@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>AI Code Debug Assistant</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>AI Python Debug Assistant</h1>
+<p>Paste your Python code and let AI explain the error.</p>
+</header>
+
+<div class="container">
+
+<div class="editor-panel">
+
+<h3>Code Editor</h3>
+
+<textarea id="code" placeholder="Paste your Python code here..."></textarea>
+
+<button onclick="analyzeCode()">Analyze Code</button>
+
+</div>
+
+<div class="result-panel">
+
+<h3>AI Debug Result</h3>
+
+<div class="result-box">
+<h4>Explanation</h4>
+<p id="explanation"></p>
+</div>
+
+<div class="result-box">
+<h4>Corrected Code</h4>
+<pre id="corrected"></pre>
+</div>
+
+<div class="result-box">
+<h4>Best Practice</h4>
+<p id="practice"></p>
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
