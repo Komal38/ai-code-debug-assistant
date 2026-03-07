@@ -2,7 +2,7 @@ async function analyzeCode(){
 
 const code=document.getElementById("code").value
 
-const response=await fetch("http://127.0.0.1:8000/analyze",{
+const response=await fetch("https://ai-code-debug-assistant.onrender.com/analyze",{
 method:"POST",
 headers:{
 "Content-Type":"application/json"
